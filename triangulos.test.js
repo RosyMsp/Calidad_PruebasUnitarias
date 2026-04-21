@@ -1,11 +1,20 @@
 const triangulos = require('./triangleClassification');
- 
-// Caso de Prueba todos los lados con longitud 0
-test('Todos lados con 0', () => {
+// Casos de prueba base
+/*
+Equilatero, Escaleno, Isoceles
+Que no acepta 0
+Que no acepta decimales
+Que no aceptes valores negativos
+Que un lado sea menor que la suma de los otros 2
+Que si la suma es mayor es invalido
+Que si la suma es menor que sea invalido
+*/
+// Caso de Prueba lado con longitud 0
+test('Lado igual a 0', () => {
     // Arrange
-    const a = 0;
+    const a = 3;
     const b = 0;
-    const c = 0;
+    const c = 3;
     const expected = "No válido";
 
     // Act
@@ -428,6 +437,3 @@ test('P3 lado mayor a suma', () => {
     expect(result).toBe(expected);
     
 });
-
-
-
